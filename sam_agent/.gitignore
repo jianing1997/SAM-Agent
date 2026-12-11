@@ -1,0 +1,14 @@
+.env
+.venv/
+runtime/
+assets/
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+*.pkl
+*.pickle
+*.ckpt
+*.log
+.pytest_cache/
+.mypy_cache/

@@ -1,0 +1,65 @@
+# Private environment files
+.env
+.env.*
+!.env.example
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging output
+build/
+dist/
+*.egg-info/
+
+# Runtime and generated output
+runtime/
+outputs/
+artifacts/
+logs/
+checkpoints/
+*.log
+
+# External datasets and model packages
+/assets/
+/data/
+/training_data/
+/model_weights/
+/weights/
+/zenodo_release/
+/retro_data/
+/sam_agent/assets/
+/models/*/training_data/
+/models/*/model_weights/
+/models/*/weights/
+/models/*/results/
+
+# Large model and serialized-data formats
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.pickle
+*.joblib
+*.ss
+*.npy
+*.npz
+
+# Notebook and editor files
+.ipynb_checkpoints/
+.vscode/
+.idea/
+*.swp
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini

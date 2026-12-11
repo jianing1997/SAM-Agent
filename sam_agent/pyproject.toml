@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sam-agent-runtime"
+version = "0.1.0"
+description = "Strict six-specialist plus two-auxiliary SAM-Agent runtime"
+requires-python = ">=3.10"
+dependencies = [
+  "langchain>=0.3,<0.4",
+  "langchain-core>=0.3,<0.4",
+  "langchain-openai>=0.3,<0.4",
+  "numpy>=1.24,<3",
+  "numba>=0.57,<1",
+  "pydantic>=2,<3",
+  "rdkit>=2023.9",
+  "requests>=2.31,<3",
+  "tqdm>=4.65,<5",
+  "scipy>=1.10,<2",
+  "pyyaml>=6,<7",
+  "pandas>=1.5,<3",
+  "joblib>=1.3,<2",
+  "addict>=2.4,<3",
+  "scikit-learn>=1.2,<2",
+  "torch>=1.13,<3",
+]
+
+[project.optional-dependencies]
+literature-ocr = [
+  "DECIMER-Segmentation",
+  "DECIMER-Image_Classifier",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

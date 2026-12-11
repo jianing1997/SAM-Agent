@@ -1,0 +1,2 @@
+{"example_id":"standardize_smiles","mode":"specialist","specialist":"cheminformatics_agent","request":{"operation":"standardize_smiles","smiles":["O=P(O)(O)CCc1ccccc1","c1ccc(CCP(=O)(O)O)cc1"]}}
+{"example_id":"predict_properties","mode":"sam_agent","prompt":"Predict the HOMO and LUMO energies of benzene (c1ccccc1). Report numerical values with units and state any limitation if the required model assets are unavailable."}
