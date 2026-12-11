@@ -38,6 +38,10 @@ Set the variables required by the components you use:
 
 See [`sam_agent/README.md`](sam_agent/README.md) for runtime asset details.
 
+## Data and models
+
+The companion datasets, model weights, knowledge resources and evaluation records are available at [Zenodo](https://doi.org/10.5281/zenodo.25042315).
+
 ## Licence
 
 Project-authored source code is released under the [MIT License](LICENSE). Third-party terms are listed in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).

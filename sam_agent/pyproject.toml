@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sam-agent-runtime"
-version = "0.1.0"
+version = "1.0.0"
 description = "Strict six-specialist plus two-auxiliary SAM-Agent runtime"
 requires-python = ">=3.10"
 dependencies = [
